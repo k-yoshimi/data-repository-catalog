@@ -45,7 +45,7 @@ Please report this to https://github.com/markedjs/marked.`,e){let e=`<p>An error
           flex: 1; font-size: 1rem; padding: 12px 16px; border: 1px solid #cdd6e3;
           border-radius: 10px; background: #fff; color: #1b2733; outline: none;
         }
-        .ask-form input:focus { border-color: #0b4f8a; box-shadow: 0 0 0 3px rgba(11,79,138,0.18); }
+        .ask-form input:focus { border-color: var(--brand); box-shadow: 0 0 0 2px var(--brand); }
         .ask-form button {
           border: none; background: #0b4f8a; color: #fff; font-weight: 700;
           padding: 0 22px; border-radius: 10px; cursor: pointer; font-size: 0.95rem;
